@@ -1,6 +1,6 @@
 # Hi, I'm Atul Kumar 👋
 
-**Backend-Focused Full Stack Developer** with nearly **2 years of experience** building production web applications.
+**Backend-Focused Full Stack Developer** with **2 years of experience** building production web applications.
 I enjoy designing scalable backend systems, building secure REST APIs, optimizing databases, and deploying applications to production. While my primary focus is backend engineering, I also contribute across the full stack when required.
 
 ---
