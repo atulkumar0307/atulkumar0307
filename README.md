@@ -5,7 +5,7 @@ I enjoy designing scalable backend systems, building secure REST APIs, optimizin
 
 ---
 
-## 🚀 What I'm Working On
+## 🚀 What I'm Working on
 
 - 🔔 **NotifyHub** – Multi-Channel Notification Platform
 - ⚙️ **Common Backend** – Production-ready Express.js starter
